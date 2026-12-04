@@ -1,0 +1,17 @@
+{
+ "raw_rows": 1844831,
+ "clean_rows": 1844830,
+ "raw_GB": 6.22,
+ "parquet_GB": 1.2,
+ "parquet_smaller_x": 5.2,
+ "Q1_speedup_x": 22.9,
+ "Q2_speedup_x": 2.9,
+ "schema_inference_s": 78.3,
+ "cache_speedup_x": 1.7,
+ "best_partitions": 16,
+ "partition_speedup_x_vs_1": 4.5,
+ "max_core_speedup_x": 10.0,
+ "cores": 16,
+ "final_relevant": 26343,
+ "relevant_pct_of_all": 1.43
+}

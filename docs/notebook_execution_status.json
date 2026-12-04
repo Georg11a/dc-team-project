@@ -1,0 +1,344 @@
+[
+  {
+    "path": "02 scripts/additional_scripts/01_Data_Collection_and_LLM_Annotation.ipynb",
+    "code_cells": 29,
+    "executed_code_cells": 28,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "bce44499e8a05fbee11c15a984025f6c2cdb4f524735cc6db41f7d98757f45ee"
+  },
+  {
+    "path": "02 scripts/additional_scripts/02_Model_Training_and_Evaluation_2650_English.ipynb",
+    "code_cells": 32,
+    "executed_code_cells": 32,
+    "errors": [],
+    "outputs_cleared_for_git": false,
+    "source_sha256": "93eea0433bdb9cbfc2e6e10aba7d577d4a604956d8b507622b76da43732af32f"
+  },
+  {
+    "path": "02 scripts/additional_scripts/02_Model_Training_and_Evaluation_3000_English.ipynb",
+    "code_cells": 33,
+    "executed_code_cells": 32,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "446b4fd6cef9a13332cda65b354ef6d66260604f29e608cfc17532625d32b747"
+  },
+  {
+    "path": "02 scripts/additional_scripts/02_Model_Training_and_Evaluation_combined_v2_English_fixed.ipynb",
+    "code_cells": 32,
+    "executed_code_cells": 30,
+    "errors": [
+      {
+        "cell_index": 47,
+        "error": "AcceleratorError",
+        "message": "CUDA error: out of memory\nSearch for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `"
+      }
+    ],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "ebdc62587a8bf2967de482756fa79acbfcf1d247b1af4d5096c75df151cbd7d7"
+  },
+  {
+    "path": "02 scripts/additional_scripts/03_Full_Corpus_Inference_and_Trends.ipynb",
+    "code_cells": 9,
+    "executed_code_cells": 9,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "3bdcb2fa653eac7e2a77af39ed389a2794385a8b18b3da32cb6f79b34a4e75d1"
+  },
+  {
+    "path": "02 scripts/additional_scripts/03_Full_Corpus_RoBERTa_10_Communities_Resume_v2.ipynb",
+    "code_cells": 8,
+    "executed_code_cells": 4,
+    "errors": [
+      {
+        "cell_index": 8,
+        "error": "ValueError",
+        "message": "No raw files for required communities: ['cscareerquestions', 'lawyertalk', 'medicine', 'nursing', 'uxdesign']"
+      }
+    ],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "ae3de19405216e67054406fadffb715a6f2aec3f53ebb17741bde83c4222b0b8"
+  },
+  {
+    "path": "02 scripts/additional_scripts/03_Full_Corpus_RoBERTa_5_Communities_BodyRequired_v2_2.ipynb",
+    "code_cells": 10,
+    "executed_code_cells": 9,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "2db4107e2dd13583f0cb9c798a5d78af06565814346da8ec671874f054a5efb9"
+  },
+  {
+    "path": "02 scripts/additional_scripts/03_Full_Corpus_RoBERTa_5_Communities_Resume_v2_1.ipynb",
+    "code_cells": 8,
+    "executed_code_cells": 4,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "3e18a7897b9002b4102f37c2c9cec40bbc8042d675097dc2362b5505db11ea5c"
+  },
+  {
+    "path": "02 scripts/additional_scripts/03_RoBERTa_New5_Merge10_Resume_v3.ipynb",
+    "code_cells": 8,
+    "executed_code_cells": 8,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "521c0b8cde88de5a6dcc27769c87730214a52d24e426b90a3e6a2b77d9253310"
+  },
+  {
+    "path": "02 scripts/additional_scripts/03_Sample_EDA_and_RQ_Analysis_3000.ipynb",
+    "code_cells": 5,
+    "executed_code_cells": 2,
+    "errors": [
+      {
+        "cell_index": 2,
+        "error": "AnalysisException",
+        "message": "[PATH_NOT_FOUND] Path does not exist: file:/sfs/weka/scratch/wsn4bd/distributed_computing_labs/scripts_v1/data/combined_final_3000_with_metadata.jsonl."
+      }
+    ],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "24d29736293fdf991bc57b1b04f90e0b0fb9692eb8ed5b06cd99b73fef482986"
+  },
+  {
+    "path": "02 scripts/additional_scripts/03_Sample_EDA_and_RQ_Analysis_3000_javafix_v2.ipynb",
+    "code_cells": 7,
+    "executed_code_cells": 7,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "b85780694c58b232afc0d67db7375ebbef91fe1d59fae0d9eb45d0d02a4f9788"
+  },
+  {
+    "path": "02 scripts/additional_scripts/04_Analyze_3000_Posts_with_Semantics.ipynb",
+    "code_cells": 20,
+    "executed_code_cells": 19,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "a15c77846f3bd0597aafdbff29db9596b1a6ed0b81f8be03e6378eef512d9208"
+  },
+  {
+    "path": "02 scripts/additional_scripts/04_Analyze_3000_Posts_with_Work_Semantics_v2.ipynb",
+    "code_cells": 21,
+    "executed_code_cells": 21,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "cdeeb8d402ecc4354d5fb72a4b37eada40f05136bac444e731821bbfb61a5916"
+  },
+  {
+    "path": "02 scripts/additional_scripts/04_Analyze_3000_Posts_with_Work_Semantics_v2_1.ipynb",
+    "code_cells": 22,
+    "executed_code_cells": 11,
+    "errors": [
+      {
+        "cell_index": 19,
+        "error": "RuntimeError",
+        "message": "Extraction stopped: excessive structural failures in the last batch. Check post_results errors; completed checkpoints are retained. Do not plot this incomplete run."
+      }
+    ],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "2957d1e58b33219f9cb547548f04144ed12bea253875f9fc2f26f8c9e662f2d2"
+  },
+  {
+    "path": "02 scripts/additional_scripts/04_Inspect_Early_Relevant_Posts_fixed.ipynb",
+    "code_cells": 10,
+    "executed_code_cells": 10,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "16ec6060b21b76658696c0e61206c8fee0f824807acd7708d4e90e57497b590c"
+  },
+  {
+    "path": "02 scripts/additional_scripts/04_Relevant_Post_Semantics_10_Communities_resume_v1_1.ipynb",
+    "code_cells": 6,
+    "executed_code_cells": 6,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "3f9c84a676e4e1f47a453553298b0ffc3862cfeb5bf5bfa7807aac3385caa4b1"
+  },
+  {
+    "path": "02 scripts/additional_scripts/04_Relevant_Post_Semantics_10_Communities_v1.ipynb",
+    "code_cells": 10,
+    "executed_code_cells": 9,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "ced746bdac6ebbc22e0ef9a38822426a2a3113dc6e5d44a97c2065abe151de4c"
+  },
+  {
+    "path": "02 scripts/additional_scripts/04_Semantic_Analysis_3000_Rivanna.ipynb",
+    "code_cells": 11,
+    "executed_code_cells": 2,
+    "errors": [
+      {
+        "cell_index": 4,
+        "error": "ModuleNotFoundError",
+        "message": "Could not import module 'PreTrainedModel'. Are this object's requirements defined correctly?"
+      }
+    ],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "7ec6b6f24100a3676e6c7930077487d9ceb296d576b7753841abe2ec7c71aa60"
+  },
+  {
+    "path": "02 scripts/additional_scripts/04_Semantic_Analysis_3000_Rivanna_fix_v2.ipynb",
+    "code_cells": 11,
+    "executed_code_cells": 11,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "bb0d0ee0ea01038126eb44af67c76345f3f6307e2ae4d181ffcc86c5160a22a1"
+  },
+  {
+    "path": "02 scripts/additional_scripts/05_Work_Experience_Semantic_Coding_3000_Rivanna.ipynb",
+    "code_cells": 9,
+    "executed_code_cells": 2,
+    "errors": [
+      {
+        "cell_index": 4,
+        "error": "RuntimeError",
+        "message": "DEPENDENCIES_INSTALLED_RESTART_REQUIRED: Installation completed. Kernel > Restart Kernel, then Run > Run All Cells. Do not skip this restart."
+      }
+    ],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "22992e4f4068d6debb8e5da77b269b83d1e563aed395a3db41bfa66ab71899fd"
+  },
+  {
+    "path": "02 scripts/additional_scripts/05_Work_Experience_Semantic_Coding_3000_Rivanna_fix_v2.ipynb",
+    "code_cells": 9,
+    "executed_code_cells": 9,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "a8d6d3e67a87065b0f5b16f3cf3ade72b25d4bc204ee7ae4275519ed5b1eb54f"
+  },
+  {
+    "path": "02 scripts/additional_scripts/06_Claim_Level_Semantics_3000_Rivanna_fix_v3.ipynb",
+    "code_cells": 11,
+    "executed_code_cells": 8,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "36d4f1c182d78f86fc8b5fa6d1647282874d3659a1917c7d83faa201e5280c6d"
+  },
+  {
+    "path": "02 scripts/additional_scripts/06_Claim_Level_Semantics_3000_recovery_v4.ipynb",
+    "code_cells": 16,
+    "executed_code_cells": 16,
+    "errors": [
+      {
+        "cell_index": 24,
+        "error": "KeyboardInterrupt",
+        "message": ""
+      }
+    ],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "b51df2444e2347b25945384c39b2d54c220a524c0e4dbc952e39707c69fe4367"
+  },
+  {
+    "path": "02 scripts/additional_scripts/06_Claim_Level_Semantics_3000_resume_v4_4.ipynb",
+    "code_cells": 10,
+    "executed_code_cells": 10,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "a1eb5d412030078ed0691fd0bbc5acfc2f88d131e17700876aac1d5ffa508c48"
+  },
+  {
+    "path": "02 scripts/additional_scripts/07_Relevance_Benchmark_and_Human350_Audit.ipynb",
+    "code_cells": 7,
+    "executed_code_cells": 7,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "e9bd41387186b58659dac41bbb53ec361c59c8fab04e7a41cbd51e64546efdce"
+  },
+  {
+    "path": "02 scripts/additional_scripts/nb06_community_classifier_cv_macro.ipynb",
+    "code_cells": 6,
+    "executed_code_cells": 1,
+    "errors": [
+      {
+        "cell_index": 1,
+        "error": "AssertionError",
+        "message": "Run nb01 first, or set NB06_INPUT: /sfs/weka/scratch/wsn4bd/distributed_computing_labs/scripts_v1/out/posts_clean.parquet"
+      }
+    ],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "3519199ace4c7e53960e0fc89c9280123b587c700386389cfa9f914e4af444c9"
+  },
+  {
+    "path": "02 scripts/deberta_and_nb06/deberta_full_raw_inference.ipynb",
+    "code_cells": 5,
+    "executed_code_cells": 3,
+    "errors": [
+      {
+        "cell_index": 5,
+        "error": "RuntimeError",
+        "message": "CUDA is unavailable. Use a GPU Jupyter session/PyTorch kernel; no CPU fallback is automatic."
+      }
+    ],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "17ec11c37c42b1074444c7ee9cb6aab2e8f1b31b9c0edf3a9ea927ca9cd45cce"
+  },
+  {
+    "path": "02 scripts/deberta_and_nb06/nb06_community_classifier_cv_macro.ipynb",
+    "code_cells": 6,
+    "executed_code_cells": 0,
+    "errors": [],
+    "outputs_cleared_for_git": true,
+    "source_sha256": "b6041ba46bb952171751c49b53ad51423f1b25f1765fd92241d7fd91c5b6f8e5"
+  },
+  {
+    "path": "02 scripts/spark_and_theme_analysis/nb00_spark_full_corpus_benchmarks.ipynb",
+    "code_cells": 14,
+    "executed_code_cells": 14,
+    "errors": [],
+    "outputs_cleared_for_git": false,
+    "source_sha256": "a2cd80abd6a062b9b4b39857c8bc47daf138a38e72caec8037b764f9837e30ba"
+  },
+  {
+    "path": "02 scripts/spark_and_theme_analysis/theme/nb01_preprocess_aitype.ipynb",
+    "code_cells": 8,
+    "executed_code_cells": 8,
+    "errors": [],
+    "outputs_cleared_for_git": false,
+    "source_sha256": "46fc9c6e7d73bf5f418842b03481772abfd48a5c93fc6062058261b6a4fc0807"
+  },
+  {
+    "path": "02 scripts/spark_and_theme_analysis/theme/nb02_topic_model_lda.ipynb",
+    "code_cells": 6,
+    "executed_code_cells": 6,
+    "errors": [],
+    "outputs_cleared_for_git": false,
+    "source_sha256": "b2f54271903603c4de660d764b8ae42cf489e83bf678c0c44bb8a76830d0a9b3"
+  },
+  {
+    "path": "02 scripts/spark_and_theme_analysis/theme/nb03_distinctive_words.ipynb",
+    "code_cells": 4,
+    "executed_code_cells": 4,
+    "errors": [],
+    "outputs_cleared_for_git": false,
+    "source_sha256": "d04089b99abb137b8aaeb733ff1ada120ff10f99aa0c41c092fd755bbbb22863"
+  },
+  {
+    "path": "02 scripts/spark_and_theme_analysis/theme/nb04_theme_model_masked.ipynb",
+    "code_cells": 4,
+    "executed_code_cells": 4,
+    "errors": [],
+    "outputs_cleared_for_git": false,
+    "source_sha256": "812372db6fd654aa77054adc42e96f39d84831abd1b34a37191c3f728d1a1854"
+  },
+  {
+    "path": "02 scripts/spark_and_theme_analysis/theme/nb05_shared_vs_specific_semantics.ipynb",
+    "code_cells": 12,
+    "executed_code_cells": 12,
+    "errors": [],
+    "outputs_cleared_for_git": false,
+    "source_sha256": "474dfa30a06bed118c5709f09a9535eb3ff03f1d7c57519e1f12927341378837"
+  },
+  {
+    "path": "02 scripts/spark_and_theme_analysis/theme/nb06_community_classifier.ipynb",
+    "code_cells": 8,
+    "executed_code_cells": 8,
+    "errors": [],
+    "outputs_cleared_for_git": false,
+    "source_sha256": "001d9982479e8e35cc6deab56346419ac99d40ddf6f6f3736558d17f58090a0b"
+  },
+  {
+    "path": "02 scripts/spark_and_theme_analysis/theme/nb07_story_figures.ipynb",
+    "code_cells": 8,
+    "executed_code_cells": 8,
+    "errors": [],
+    "outputs_cleared_for_git": false,
+    "source_sha256": "9d76821475539b078160fb1b6b054b16b23783d6d3741fd14bb7b83934b18bc2"
+  }
+]

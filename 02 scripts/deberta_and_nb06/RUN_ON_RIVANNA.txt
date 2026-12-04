@@ -1,0 +1,146 @@
+使用你们训练后的 DeBERTa，重新筛选十个社区的全部原始帖子
+更新日期：2026-12-04
+
+一、已经在服务器核对的内容
+
+项目目录：
+/scratch/wsn4bd/distributed_computing_labs/scripts_v1
+
+训练后的模型目录：
+/scratch/wsn4bd/distributed_computing_labs/scripts_v1/runs/final_labels_2650_cdfad2dd230b4fbd94cfc19c53bea94e/models/deberta
+
+目录里有 model.safetensors、tokenizer.json、tokenizer_config.json、config.json、training_metadata.json。
+这是用 1,531 条训练样本微调后的 DeBERTa，训练了 3 个 epoch。
+原始基础模型是 microsoft/deberta-v3-base，但本次不会加载/下载基础模型重新初始化分类头。
+保持 training_metadata 中的 use_fast_tokenizer=False、max_length=256、float32。
+正类索引为 1，与 Notebook 02 一致。
+验证阈值来自同一训练 run 的 validation.json：deberta.metrics.threshold≈0.55。
+不会沿用 RoBERTa 的 0.70 阈值，也不会从测试集重新找阈值。
+
+data/raw/ 现在已经有 810 个散装 JSONL：十个社区，每个 81 个。
+raw_files.tar.gz 内有 405 个 JSONL，分别是 Lawyertalk、nursing、cscareerquestions、medicine、UXDesign。
+这些归档文件对应的 JSONL 都已解压出来。
+新脚本读散装文件及归档中的 JSONL，并按帖子 ID 去重；不会把副本重复送入模型。
+归档流式读取，不会向磁盘展开其目录。coverage.json、tar 内的非 JSONL 和 Apple sidecar 都不读。
+
+二、把包放在哪里、怎么跑
+
+把整个 deberta_and_nb06_20261204 文件夹上传到 scripts_v1/。
+如果上传的是 zip，可在 Jupyter Terminal 运行：
+
+cd /scratch/wsn4bd/distributed_computing_labs/scripts_v1
+unzip deberta_and_nb06_20261204.zip
+
+打开：
+scripts_v1/deberta_and_nb06_20261204/deberta_full_raw_inference.ipynb
+
+使用有 GPU 资源的 Jupyter session，选择与 Notebook 02 相同的 PyTorch 2.9.0 kernel。
+PyTorch kernel 本身不等于已分配 GPU；推理前脚本会检查 torch.cuda.is_available()。
+不要在登录节点启动全量推理，也不要为了通过检查擅自换成 CPU 全量跑。
+
+按 notebook 顺序运行：
+1. 设置项目、模型、输出路径。
+2. prepare-only：扫描所有原始文件、按 ID 去重、验证十个社区覆盖，写入 SQLite。
+3. GPU inference：用训练后的权重给每条唯一帖子打分。每批保存进度，每约 30 秒报告吞吐量和 ETA。
+4. 查看 summary.json 和各社区计数。
+5. 创建独立的 ai_work_theme_analysis_deberta 目录，准备下游分析。
+
+若中断，重开同一 notebook、用相同路径重跑；已完成文件和已打分帖子会跳过。
+中断的输入文件重新读取，未提交的批次重新推理。不会跳过坏 JSON；遇到坏行会报来源和行号。
+如果更换模型、阈值或原始文件清单，使用新的输出目录，不要复用旧 checkpoint。
+不要同时运行两份相同输出路径的作业。
+若运行环境缺依赖，优先使用 Notebook 02 原来成功的环境；本脚本不自动 pip 升级环境。
+保留约 10–20 GB scratch 空间用于去重数据库及导出；实际用量取决于文本长度。
+
+若你已经位于分配了 GPU 的终端，并已激活 Notebook 02 的 Python 环境，也可运行：
+
+cd /scratch/wsn4bd/distributed_computing_labs/scripts_v1/deberta_and_nb06_20261204
+python -u deberta_full_raw_inference.py --prepare-only
+python -u deberta_full_raw_inference.py --device cuda --batch-size 8
+python prepare_deberta_analysis.py
+
+三、全量推理结果在哪里
+
+/scratch/wsn4bd/distributed_computing_labs/scripts_v1/runs/deberta_full_raw_v1/
+
+- relevant_posts_deberta_10communities.jsonl：新筛出的相关帖子，字段兼容 nb01。
+- all_post_scores.jsonl：所有唯一原始帖子的概率和预测，包括没被选中的帖子。
+- summary.json：仅全部推理和导出完成后生成，status=COMPLETED。
+- counts_by_community.csv：十个社区原始唯一帖数、选入数和占比。
+- input_audit.json：文件/归档统计、重复 ID、重复内容冲突、来源 SHA256。
+- run_config.json：权重/tokenizer 文件 SHA256、来源清单、阈值、训练元数据。
+- runtime.json：实际推理环境。
+- progress.sqlite：断点续跑数据库，保留它才能继续未完成的推理。
+
+这次相关帖数由 DeBERTa 结果决定，不固定为 26,343。
+新文件仅含模型判定；没有自动并入原来人工/LLM 补入的帖子。
+因此与旧 26,343 条比较时，同时存在模型和人工补入规则的差异，不能全归因为模型性能。
+同一原始 ID 有不同版本时，散装 JSONL 优先，之后按文件顺序取首次出现版本；冲突数写入 audit。
+
+四、下游 nb01–nb07
+
+prepare_deberta_analysis.py 在推理成功后创建：
+/scratch/wsn4bd/distributed_computing_labs/scripts_v1/ai_work_theme_analysis_deberta/
+
+它复制现有 ai_work_theme_analysis 中的 notebook、Python 文件及主题参考文件，清空旧 notebook 输出，
+放入修正后的 nb06，并把新相关帖子链接到 data/relevant_posts_final_10communities.jsonl。
+这个文件名只是兼容 nb01；CORPUS_PROVENANCE.json 会记录它来自 DeBERTa。
+旧 out/、fig/、模型和中间 Parquet 不复制。目标文件夹已存在时停止，不自动覆盖。
+
+在新目录按顺序运行 nb01 → nb02 → nb03 → nb04 → nb05 → nb06_cv_macro → nb07（如果已安装更新包）。
+每个 notebook 用独立/重启后的 kernel，保留 Java 初始化。
+变更语料后必须重新计算主题、特征词和分类结果，不能复用旧的 out/。
+若 nb05 提示主题需要人工命名，检查与 theme_reference 的匹配，不要直接跳过检查。
+旧文字描述中的 26,343、主题名称/共有特有结论、比例与图表解释要根据新输出更新。
+nb00 原始数据性能结果可保留；其中 final_relevant 和相关比例需要按新语料重新计算/注明版本。
+
+五、nb06 修改了什么
+
+文件：nb06_community_classifier_cv_macro.ipynb（独立可运行；.py 是同内容脚本）。
+在分析目录运行，读取 out/posts_clean.parquet。
+约 80% development / 20% test，按规范化文本的重复组拆分；development 内三折分组交叉验证。
+完全相同的规范化文本保持在同一组，但没有完整检测所有近重复/转帖。
+模型族和超参数都按三折平均 Macro F1 选择；准确并列时按预先给定 config_id 决定。
+词表、IDF、职业词屏蔽、LDA、标准化、特征选择、类权重均只从该折训练部分拟合。
+不再把全语料 nb03/nb04 的屏蔽词和 LDA 直接用于分类器；分类器主题为各训练折自己学出的 18 维特征。
+固定赢家并写 champion_selection.json 后，在整个 development 上重拟合，再仅对赢家做最终 test 评估。
+真正的 Macro F1 对十个类别等权平均；没有误用 Spark 默认的 weighted F1。
+
+输出目录：
+<当前分析目录>/out/nb06_cv_macro/<运行时间_随机后缀>/
+
+- clf_cv_results.csv：每组配置的 CV Macro F1。
+- clf_cv_fold_metrics.csv：逐折结果。
+- champion_selection.json：测试前冻结的选择。
+- clf_test_metrics.csv / test_evaluation.json：最终测试结果。
+- clf_champion_per_class.csv、clf_champion_confusion.csv、test_predictions.jsonl。
+- model/：包含训练后的特征阶段与分类器的 Spark PipelineModel。
+- fig/fig_cv_model_comparison.png：按 CV 比较模型。
+- fig/fig_confusion_champion.png：测试集混淆矩阵。
+- fig/fig_champion_sensitivity.png：按 CV Macro F1 的超参数敏感性。
+
+这比原脚本工作更多，尤其每折重学 LDA；不要沿用旧的“25分钟”估计。
+结果仍是对已探索过的语料作协议修正，不应称为全新的盲测证据。
+
+六、Notebook 02 与 nb06 的区别、关系
+
+Notebook 02：二分类，判定“相关/不相关”。训练标签来自已标注样本；LLM 标签上的分数不是人工确认的准确率。
+RoBERTa、DeBERTa 属于这一步。原 notebook 依据验证集选 RoBERTa，之后测试集显示 DeBERTa F1 更高。
+“evaluation”是评估动作，不天然等于某个集合；validation 和 test 才是不同的数据角色。
+可将 DeBERTa 用于额外全量筛选，但要说明这个选择是在看过测试对比后作出的，不能回称验证集选出的赢家。
+每个候选模型的分类阈值仍可使用原来的验证集阈值；不要根据测试标签调它。
+
+nb06：十分类，输入为筛出的相关帖文本，标签为帖子实际所属 subreddit。
+三个 Spark 模型用于判断不同社区的文本可区分性，不再次判定帖子是否相关。
+链条：原始帖子 → Notebook 02 训练好的相关性模型 → 全量相关性筛选 → nb01–05 特征/主题分析 → nb06 社区分类。
+nb06 也不需要额外 LLM 社区标签；但其研究语料继承了上游相关性模型和训练标签的限制。
+
+七、验证范围
+
+本地已验证：PySpark 3.5.7 + Java 17，800 条模拟帖子完整执行三折/三模型族/最终评估与模型保存；
+Macro F1 与 sklearn 在类别不均衡、缺失类别场景下一致；压缩包独有社区读取、ID 去重、断点续跑、
+输入变化保护、坏行事务回滚、阈值边界、nb01 字段兼容、独立下游文件夹建立均通过。
+推理批次处理用真实 PyTorch + 模拟模型验证，不代表真实 DeBERTa 精度或速度。
+两个 notebook 均通过格式和逐代码单元语法检查，交付版没有模拟结果输出。
+实际训练权重、验证阈值、十社区文件覆盖已在 Rivanna 只读核对。
+尚未替你启动真实百万条 DeBERTa GPU 推理，也没有替你重跑真实数据 nb06。

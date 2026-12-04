@@ -1,0 +1,10 @@
+# Spark analysis environment; use the existing PyTorch container for transformer work.
+pyspark==3.5.7
+numpy
+pandas
+pyarrow
+scikit-learn>=1.1
+matplotlib
+nbconvert
+ipykernel
+jdk4py>=17,<18

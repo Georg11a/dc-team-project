@@ -1,0 +1,5 @@
+flag,posts,distinct_texts
+no explicit AI term in text,1725,
+duplicate/cross-posted (same title + body start),473,222.0
+"graphic_design: likely '.ai' Illustrator-file sense, no genAI cue",314,
+body removed by moderator / deleted,8,

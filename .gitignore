@@ -1,0 +1,32 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Downloaded corpora and generated model/intermediate artifacts
+*.jsonl
+*.jsonl.gz
+*.tar.gz
+*.zip
+*.parquet
+*.parquet/
+*.npy
+*.npz
+*.sqlite
+*.sqlite-*
+*.safetensors
+*.pt
+*.pth
+model_cache/
+models/
+lda_theme_model/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Exported small CSV/JSON tables and figures are deliberately tracked.

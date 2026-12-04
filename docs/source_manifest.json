@@ -1,0 +1,492 @@
+{
+  "source": "/sfs/weka/scratch/wsn4bd/distributed_computing_labs/scripts_v1",
+  "file_count": 121,
+  "files": [
+    {
+      "archive_path": "02 scripts/additional_scripts/01_Data_Collection_and_LLM_Annotation.ipynb",
+      "source": "01_Data_Collection_and_LLM_Annotation.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/02_Model_Training_and_Evaluation_2650_English.ipynb",
+      "source": "02_Model_Training_and_Evaluation_2650_English.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/02_Model_Training_and_Evaluation_3000_English.ipynb",
+      "source": "02_Model_Training_and_Evaluation_3000_English.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/02_Model_Training_and_Evaluation_combined_v2_English_fixed.ipynb",
+      "source": "02_Model_Training_and_Evaluation_combined_v2_English_fixed.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/03_Full_Corpus_Inference_and_Trends.ipynb",
+      "source": "03_Full_Corpus_Inference_and_Trends.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/03_Full_Corpus_RoBERTa_10_Communities_Resume_v2.ipynb",
+      "source": "03_Full_Corpus_RoBERTa_10_Communities_Resume_v2.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/03_Full_Corpus_RoBERTa_5_Communities_BodyRequired_v2_2.ipynb",
+      "source": "03_Full_Corpus_RoBERTa_5_Communities_BodyRequired_v2_2.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/03_Full_Corpus_RoBERTa_5_Communities_Resume_v2_1.ipynb",
+      "source": "03_Full_Corpus_RoBERTa_5_Communities_Resume_v2_1.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/03_RoBERTa_New5_Merge10_Resume_v3.ipynb",
+      "source": "03_RoBERTa_New5_Merge10_Resume_v3.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/03_Sample_EDA_and_RQ_Analysis_3000.ipynb",
+      "source": "03_Sample_EDA_and_RQ_Analysis_3000.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/03_Sample_EDA_and_RQ_Analysis_3000_javafix_v2.ipynb",
+      "source": "03_Sample_EDA_and_RQ_Analysis_3000_javafix_v2.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/04_Analyze_3000_Posts_with_Semantics.ipynb",
+      "source": "04_Analyze_3000_Posts_with_Semantics.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/04_Analyze_3000_Posts_with_Work_Semantics_v2.ipynb",
+      "source": "04_Analyze_3000_Posts_with_Work_Semantics_v2.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/04_Analyze_3000_Posts_with_Work_Semantics_v2_1.ipynb",
+      "source": "04_Analyze_3000_Posts_with_Work_Semantics_v2_1.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/04_Inspect_Early_Relevant_Posts_fixed.ipynb",
+      "source": "04_Inspect_Early_Relevant_Posts_fixed.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/04_Relevant_Post_Semantics_10_Communities_resume_v1_1.ipynb",
+      "source": "04_Relevant_Post_Semantics_10_Communities_resume_v1_1.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/04_Relevant_Post_Semantics_10_Communities_v1.ipynb",
+      "source": "04_Relevant_Post_Semantics_10_Communities_v1.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/04_Semantic_Analysis_3000_Rivanna.ipynb",
+      "source": "04_Semantic_Analysis_3000_Rivanna.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/04_Semantic_Analysis_3000_Rivanna_fix_v2.ipynb",
+      "source": "04_Semantic_Analysis_3000_Rivanna_fix_v2.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/05_Work_Experience_Semantic_Coding_3000_Rivanna.ipynb",
+      "source": "05_Work_Experience_Semantic_Coding_3000_Rivanna.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/05_Work_Experience_Semantic_Coding_3000_Rivanna_fix_v2.ipynb",
+      "source": "05_Work_Experience_Semantic_Coding_3000_Rivanna_fix_v2.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/06_Claim_Level_Semantics_3000_Rivanna_fix_v3.ipynb",
+      "source": "06_Claim_Level_Semantics_3000_Rivanna_fix_v3.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/06_Claim_Level_Semantics_3000_recovery_v4.ipynb",
+      "source": "06_Claim_Level_Semantics_3000_recovery_v4.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/06_Claim_Level_Semantics_3000_resume_v4_4.ipynb",
+      "source": "06_Claim_Level_Semantics_3000_resume_v4_4.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/07_Relevance_Benchmark_and_Human350_Audit.ipynb",
+      "source": "07_Relevance_Benchmark_and_Human350_Audit.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/README_Reddit_AI_Work_Pipeline.docx",
+      "source": "README_Reddit_AI_Work_Pipeline.docx"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/README_spark.md",
+      "source": "README_spark.md"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/archive_old_notebooks.sh",
+      "source": "archive_old_notebooks.sh"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/claim_recovery_fix_v4_5.py",
+      "source": "claim_recovery_fix_v4_5.py"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/deberta_full_raw_inference.py",
+      "source": "deberta_full_raw_inference.py"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/evidence_fix_v4_2.py",
+      "source": "evidence_fix_v4_2.py"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/nb00_spark_full_corpus_benchmarks.ipynb",
+      "source": "nb00_spark_full_corpus_benchmarks.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/nb00_spark_full_corpus_benchmarks.py",
+      "source": "nb00_spark_full_corpus_benchmarks.py"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/nb06_community_classifier_cv_macro.ipynb",
+      "source": "nb06_community_classifier_cv_macro.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/run_spark_bench.slurm",
+      "source": "run_spark_bench.slurm"
+    },
+    {
+      "archive_path": "02 scripts/additional_scripts/training_constraints.txt",
+      "source": "training_constraints.txt"
+    },
+    {
+      "archive_path": "02 scripts/deberta_and_nb06/RUN_ON_RIVANNA.txt",
+      "source": "deberta_and_nb06_20261204/RUN_ON_RIVANNA.txt"
+    },
+    {
+      "archive_path": "02 scripts/deberta_and_nb06/deberta_full_raw_inference.ipynb",
+      "source": "deberta_and_nb06_20261204/deberta_full_raw_inference.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/deberta_and_nb06/deberta_full_raw_inference.py",
+      "source": "deberta_and_nb06_20261204/deberta_full_raw_inference.py"
+    },
+    {
+      "archive_path": "02 scripts/deberta_and_nb06/nb06_community_classifier_cv_macro.ipynb",
+      "source": "deberta_and_nb06_20261204/nb06_community_classifier_cv_macro.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/deberta_and_nb06/nb06_community_classifier_cv_macro.py",
+      "source": "deberta_and_nb06_20261204/nb06_community_classifier_cv_macro.py"
+    },
+    {
+      "archive_path": "02 scripts/deberta_and_nb06/prepare_deberta_analysis.py",
+      "source": "deberta_and_nb06_20261204/prepare_deberta_analysis.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/README_spark.md",
+      "source": "README_spark.md"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/nb00_spark_full_corpus_benchmarks.ipynb",
+      "source": "nb00_spark_full_corpus_benchmarks.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/nb00_spark_full_corpus_benchmarks.py",
+      "source": "nb00_spark_full_corpus_benchmarks.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/run_spark_bench.slurm",
+      "source": "run_spark_bench.slurm"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/README_analysis_plan_and_results.md",
+      "source": "ai_work_theme_analysis/README_analysis_plan_and_results.md"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/README_story_figures.md",
+      "source": "ai_work_theme_analysis/README_story_figures.md"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb01_preprocess_aitype.ipynb",
+      "source": "ai_work_theme_analysis/nb01_preprocess_aitype.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb01_preprocess_aitype.py",
+      "source": "ai_work_theme_analysis/nb01_preprocess_aitype.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb02_topic_model_lda.ipynb",
+      "source": "ai_work_theme_analysis/nb02_topic_model_lda.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb02_topic_model_lda.py",
+      "source": "ai_work_theme_analysis/nb02_topic_model_lda.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb03_distinctive_words.ipynb",
+      "source": "ai_work_theme_analysis/nb03_distinctive_words.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb03_distinctive_words.py",
+      "source": "ai_work_theme_analysis/nb03_distinctive_words.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb04_theme_model_masked.ipynb",
+      "source": "ai_work_theme_analysis/nb04_theme_model_masked.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb04_theme_model_masked.py",
+      "source": "ai_work_theme_analysis/nb04_theme_model_masked.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb05_shared_vs_specific_semantics.ipynb",
+      "source": "ai_work_theme_analysis/nb05_shared_vs_specific_semantics.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb05_shared_vs_specific_semantics.py",
+      "source": "ai_work_theme_analysis/nb05_shared_vs_specific_semantics.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb06_community_classifier.ipynb",
+      "source": "ai_work_theme_analysis/nb06_community_classifier.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb06_community_classifier.py",
+      "source": "ai_work_theme_analysis/nb06_community_classifier.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb07_story_figures.ipynb",
+      "source": "ai_work_theme_analysis/nb07_story_figures.ipynb"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/nb07_story_figures.py",
+      "source": "ai_work_theme_analysis/nb07_story_figures.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/requirements.txt",
+      "source": "ai_work_theme_analysis/requirements.txt"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/run_all_notebooks.sh",
+      "source": "ai_work_theme_analysis/run_all_notebooks.sh"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/theme_match.py",
+      "source": "ai_work_theme_analysis/theme_match.py"
+    },
+    {
+      "archive_path": "02 scripts/spark_and_theme_analysis/theme/theme_reference.json",
+      "source": "ai_work_theme_analysis/theme_reference.json"
+    },
+    {
+      "archive_path": "04 visualizations/community_classifier/fig_champion_sensitivity.png",
+      "source": "ai_work_theme_analysis/fig/fig_champion_sensitivity.png"
+    },
+    {
+      "archive_path": "04 visualizations/community_classifier/fig_confusion_champion.png",
+      "source": "ai_work_theme_analysis/fig/fig_confusion_champion.png"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/spark_benchmarks/caching.csv",
+      "source": "spark_out/benchmarks/caching.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/spark_benchmarks/cores.csv",
+      "source": "spark_out/benchmarks/cores.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/spark_benchmarks/jsonl_vs_parquet.csv",
+      "source": "spark_out/benchmarks/jsonl_vs_parquet.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/spark_benchmarks/partitions.csv",
+      "source": "spark_out/benchmarks/partitions.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/spark_benchmarks/summary.json",
+      "source": "spark_out/benchmarks/summary.json"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/ai_context_words_by_occupation.csv",
+      "source": "ai_work_theme_analysis/out/ai_context_words_by_occupation.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/aitype_by_community.csv",
+      "source": "ai_work_theme_analysis/out/aitype_by_community.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/aitype_by_halfyear.csv",
+      "source": "ai_work_theme_analysis/out/aitype_by_halfyear.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/aitype_validation_sample.csv",
+      "source": "ai_work_theme_analysis/out/aitype_validation_sample.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/audit_illustrator_file_sense.csv",
+      "source": "ai_work_theme_analysis/out/audit_illustrator_file_sense.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/clf_champion_confusion.csv",
+      "source": "ai_work_theme_analysis/out/clf_champion_confusion.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/clf_champion_per_class.csv",
+      "source": "ai_work_theme_analysis/out/clf_champion_per_class.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/clf_cv_results.csv",
+      "source": "ai_work_theme_analysis/out/clf_cv_results.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/clf_lr_top_terms.csv",
+      "source": "ai_work_theme_analysis/out/clf_lr_top_terms.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/clf_test_metrics.csv",
+      "source": "ai_work_theme_analysis/out/clf_test_metrics.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/community_semantic_similarity.csv",
+      "source": "ai_work_theme_analysis/out/community_semantic_similarity.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/data_quality_audit.csv",
+      "source": "ai_work_theme_analysis/out/data_quality_audit.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/domain_mask_terms.json",
+      "source": "ai_work_theme_analysis/out/domain_mask_terms.json"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/fightin_words_occupation.csv",
+      "source": "ai_work_theme_analysis/out/fightin_words_occupation.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/fightin_words_subreddit.csv",
+      "source": "ai_work_theme_analysis/out/fightin_words_subreddit.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/lda_k_selection.csv",
+      "source": "ai_work_theme_analysis/out/lda_k_selection.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/model_contrast_specificity.csv",
+      "source": "ai_work_theme_analysis/out/model_contrast_specificity.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/story_main_theme_2023_2026.csv",
+      "source": "ai_work_theme_analysis/out/story_main_theme_2023_2026.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/story_quote_candidates.csv",
+      "source": "ai_work_theme_analysis/out/story_quote_candidates.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/story_worry_cues.csv",
+      "source": "ai_work_theme_analysis/out/story_worry_cues.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/theme_change_2023H1_2026H1.csv",
+      "source": "ai_work_theme_analysis/out/theme_change_2023H1_2026H1.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/theme_composition_by_halfyear.csv",
+      "source": "ai_work_theme_analysis/out/theme_composition_by_halfyear.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/theme_framing_by_occupation.csv",
+      "source": "ai_work_theme_analysis/out/theme_framing_by_occupation.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/theme_k_selection.csv",
+      "source": "ai_work_theme_analysis/out/theme_k_selection.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/theme_labels.json",
+      "source": "ai_work_theme_analysis/out/theme_labels.json"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/theme_shared_vs_specific.csv",
+      "source": "ai_work_theme_analysis/out/theme_shared_vs_specific.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/topic_examples_k20.csv",
+      "source": "ai_work_theme_analysis/out/topic_examples_k20.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/topic_examples_theme.csv",
+      "source": "ai_work_theme_analysis/out/topic_examples_theme.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/topic_terms_k12.csv",
+      "source": "ai_work_theme_analysis/out/topic_terms_k12.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/topic_terms_k20.csv",
+      "source": "ai_work_theme_analysis/out/topic_terms_k20.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/topic_terms_k30.csv",
+      "source": "ai_work_theme_analysis/out/topic_terms_k30.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/topic_terms_theme.csv",
+      "source": "ai_work_theme_analysis/out/topic_terms_theme.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/vocab.json",
+      "source": "ai_work_theme_analysis/out/vocab.json"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/vocab_theme.json",
+      "source": "ai_work_theme_analysis/out/vocab_theme.json"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/volume_by_community_year.csv",
+      "source": "ai_work_theme_analysis/out/volume_by_community_year.csv"
+    },
+    {
+      "archive_path": "04 visualizations/results_tables/theme_analysis/w2v_neighbours.json",
+      "source": "ai_work_theme_analysis/out/w2v_neighbours.json"
+    },
+    {
+      "archive_path": "04 visualizations/spark_benchmarks/cores.png",
+      "source": "spark_out/fig/cores.png"
+    },
+    {
+      "archive_path": "04 visualizations/spark_benchmarks/partitions.png",
+      "source": "spark_out/fig/partitions.png"
+    },
+    {
+      "archive_path": "04 visualizations/spark_benchmarks/relevant_share_by_occupation.png",
+      "source": "spark_out/fig/relevant_share_by_occupation.png"
+    },
+    {
+      "archive_path": "04 visualizations/theme_analysis/fig_aitype_by_community.png",
+      "source": "ai_work_theme_analysis/fig/fig_aitype_by_community.png"
+    },
+    {
+      "archive_path": "04 visualizations/theme_analysis/fig_semantic_similarity.png",
+      "source": "ai_work_theme_analysis/fig/fig_semantic_similarity.png"
+    },
+    {
+      "archive_path": "04 visualizations/theme_analysis/fig_theme_by_community_heatmap.png",
+      "source": "ai_work_theme_analysis/fig/fig_theme_by_community_heatmap.png"
+    },
+    {
+      "archive_path": "04 visualizations/theme_analysis/fig_theme_composition_time.png",
+      "source": "ai_work_theme_analysis/fig/fig_theme_composition_time.png"
+    },
+    {
+      "archive_path": "04 visualizations/theme_analysis/fig_volume_by_occupation.png",
+      "source": "ai_work_theme_analysis/fig/fig_volume_by_occupation.png"
+    },
+    {
+      "archive_path": "04 visualizations/theme_analysis/story1_same_worry_different_words.png",
+      "source": "ai_work_theme_analysis/fig/story1_same_worry_different_words.png"
+    },
+    {
+      "archive_path": "04 visualizations/theme_analysis/story2_what_ai_is_attached_to.png",
+      "source": "ai_work_theme_analysis/fig/story2_what_ai_is_attached_to.png"
+    },
+    {
+      "archive_path": "04 visualizations/theme_analysis/story3_worry_cues.png",
+      "source": "ai_work_theme_analysis/fig/story3_worry_cues.png"
+    },
+    {
+      "archive_path": "04 visualizations/theme_analysis/story5_what_changed.png",
+      "source": "ai_work_theme_analysis/fig/story5_what_changed.png"
+    }
+  ],
+  "missing_optional_files": [],
+  "note": "Includes current and historical scripts; inclusion does not prove successful execution. Excludes raw JSONL, model weights, Parquet, NumPy arrays, and SQLite checkpoints."
+}

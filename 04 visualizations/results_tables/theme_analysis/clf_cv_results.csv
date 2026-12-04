@@ -1,0 +1,16 @@
+regParam,cv_weighted_f1,model,elasticNetParam,numTrees,maxDepth
+0.0,0.40133064222057374,Benchmark LR (themes + length),,,
+0.01,0.4004613659471687,Benchmark LR (themes + length),,,
+0.1,0.39202123849435844,Benchmark LR (themes + length),,,
+0.001,0.723771434537511,Elastic-net LR (TF-IDF),0.0,,
+0.001,0.7684530441761536,Elastic-net LR (TF-IDF),0.5,,
+0.01,0.7400042617320032,Elastic-net LR (TF-IDF),0.0,,
+0.01,0.7786108932798932,Elastic-net LR (TF-IDF),0.5,,
+0.05,0.7562638786044295,Elastic-net LR (TF-IDF),0.0,,
+0.05,0.728602712410614,Elastic-net LR (TF-IDF),0.5,,
+0.2,0.7652534537516464,Elastic-net LR (TF-IDF),0.0,,
+0.2,0.42057623551786844,Elastic-net LR (TF-IDF),0.5,,
+,0.7211748543357254,Random forest (selected TF-IDF + themes),,100.0,10.0
+,0.751715679702078,Random forest (selected TF-IDF + themes),,100.0,20.0
+,0.7292735438874302,Random forest (selected TF-IDF + themes),,200.0,10.0
+,0.7542871050896789,Random forest (selected TF-IDF + themes),,200.0,20.0

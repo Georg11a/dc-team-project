@@ -1,0 +1,207 @@
+occupation,year,main,count,pct,theme
+Design,2023,10,44,7.857142857142857,Writing & prompting: copy-paste with ChatGPT
+Medicine,2023,1,3,3.1914893617021276,"AI business, SaaS platforms & data costs"
+Teaching,2023,4,11,2.0220588235294117,"Career choices, degrees & future of the field"
+Teaching,2023,7,61,11.213235294117647,Builders pitching AI tools & asking for pain points
+Software,2023,1,25,3.401360544217687,"AI business, SaaS platforms & data costs"
+Software,2023,5,10,1.3605442176870748,"Agents, testing & verifying AI output"
+Accounting,2026,16,5,0.32808398950131235,"Chatbots as search & advice (patients, clients)"
+Teaching,2026,9,57,5.517909002904163,"Working with AI in the daily workflow (Claude Code, context)"
+Accounting,2026,14,144,9.448818897637794,"Teams, management & org culture under AI adoption"
+Teaching,2026,13,17,1.6456921587608906,Help requests & free image tools
+Medicine,2026,17,21,5.25,"Doom and gloom: jobs, CEOs & the industry's future"
+Medicine,2026,8,2,0.5,"Slides, research tools & promo posts"
+Accounting,2026,5,24,1.5748031496062993,"Agents, testing & verifying AI output"
+Software,2023,4,176,23.94557823129252,"Career choices, degrees & future of the field"
+Design,2023,13,119,21.25,Help requests & free image tools
+Law,2023,14,5,3.6496350364963503,"Teams, management & org culture under AI adoption"
+Software,2023,2,57,7.755102040816326,"Interpersonal conflict over AI use (boss, admin, students)"
+Design,2023,11,44,7.857142857142857,Which skills to learn to stay relevant
+Design,2026,0,23,1.1575239053850026,"Research, surveys & professional ethics opinions"
+Accounting,2026,7,217,14.238845144356956,Builders pitching AI tools & asking for pain points
+Design,2026,17,91,4.579768495218923,"Doom and gloom: jobs, CEOs & the industry's future"
+Teaching,2026,4,39,3.77541142303969,"Career choices, degrees & future of the field"
+Accounting,2026,0,46,3.0183727034120733,"Research, surveys & professional ethics opinions"
+Design,2026,1,22,1.1071967790639154,"AI business, SaaS platforms & data costs"
+Teaching,2023,17,23,4.227941176470588,"Doom and gloom: jobs, CEOs & the industry's future"
+Software,2023,7,19,2.5850340136054424,Builders pitching AI tools & asking for pain points
+Design,2023,0,21,3.75,"Research, surveys & professional ethics opinions"
+Software,2023,9,30,4.081632653061225,"Working with AI in the daily workflow (Claude Code, context)"
+Accounting,2026,1,121,7.939632545931759,"AI business, SaaS platforms & data costs"
+Design,2026,14,151,7.599396074484147,"Teams, management & org culture under AI adoption"
+Law,2026,10,53,6.883116883116883,Writing & prompting: copy-paste with ChatGPT
+Software,2026,16,6,0.16246953696181965,"Chatbots as search & advice (patients, clients)"
+Medicine,2026,6,18,4.5,"AI in learning, reading & teaching content"
+Software,2023,15,45,6.122448979591836,Job search & AI in hiring
+Medicine,2026,7,43,10.75,Builders pitching AI tools & asking for pain points
+Medicine,2026,11,17,4.25,Which skills to learn to stay relevant
+Medicine,2026,14,10,2.5,"Teams, management & org culture under AI adoption"
+Teaching,2023,2,209,38.419117647058826,"Interpersonal conflict over AI use (boss, admin, students)"
+Software,2023,11,204,27.755102040816325,Which skills to learn to stay relevant
+Law,2023,0,12,8.75912408759124,"Research, surveys & professional ethics opinions"
+Law,2023,13,7,5.109489051094891,Help requests & free image tools
+Law,2026,1,61,7.922077922077922,"AI business, SaaS platforms & data costs"
+Design,2026,7,74,3.724207347760443,Builders pitching AI tools & asking for pain points
+Design,2026,2,253,12.732762959235028,"Interpersonal conflict over AI use (boss, admin, students)"
+Medicine,2026,0,44,11.0,"Research, surveys & professional ethics opinions"
+Teaching,2023,16,6,1.1029411764705883,"Chatbots as search & advice (patients, clients)"
+Law,2023,1,7,5.109489051094891,"AI business, SaaS platforms & data costs"
+Teaching,2023,9,4,0.7352941176470589,"Working with AI in the daily workflow (Claude Code, context)"
+Teaching,2023,13,21,3.860294117647059,Help requests & free image tools
+Software,2026,1,78,2.1121039805036554,"AI business, SaaS platforms & data costs"
+Teaching,2026,7,94,9.09970958373669,Builders pitching AI tools & asking for pain points
+Software,2026,0,16,0.4332520985648524,"Research, surveys & professional ethics opinions"
+Design,2026,8,4,0.20130850528434827,"Slides, research tools & promo posts"
+Medicine,2023,7,11,11.702127659574469,Builders pitching AI tools & asking for pain points
+Software,2023,10,30,4.081632653061225,Writing & prompting: copy-paste with ChatGPT
+Accounting,2023,1,29,7.474226804123711,"AI business, SaaS platforms & data costs"
+Design,2026,4,165,8.303975842979366,"Career choices, degrees & future of the field"
+Software,2026,5,115,3.113999458434877,"Agents, testing & verifying AI output"
+Law,2026,9,63,8.181818181818182,"Working with AI in the daily workflow (Claude Code, context)"
+Medicine,2026,10,19,4.75,Writing & prompting: copy-paste with ChatGPT
+Teaching,2023,11,17,3.125,Which skills to learn to stay relevant
+Medicine,2026,15,14,3.5,Job search & AI in hiring
+Law,2026,6,13,1.6883116883116882,"AI in learning, reading & teaching content"
+Law,2026,0,29,3.7662337662337664,"Research, surveys & professional ethics opinions"
+Medicine,2023,16,2,2.127659574468085,"Chatbots as search & advice (patients, clients)"
+Software,2023,14,44,5.98639455782313,"Teams, management & org culture under AI adoption"
+Design,2026,12,5,0.25163563160543534,"Websites, extensions & casual sharing (low coherence)"
+Accounting,2023,14,25,6.443298969072165,"Teams, management & org culture under AI adoption"
+Medicine,2023,6,10,10.638297872340425,"AI in learning, reading & teaching content"
+Design,2023,15,15,2.6785714285714284,Job search & AI in hiring
+Accounting,2023,3,4,1.0309278350515463,"Mixed: files, meeting summaries & bubble talk (low coherence)"
+Law,2023,4,14,10.218978102189782,"Career choices, degrees & future of the field"
+Software,2023,13,7,0.9523809523809523,Help requests & free image tools
+Law,2026,7,150,19.48051948051948,Builders pitching AI tools & asking for pain points
+Software,2026,7,38,1.0289737340915246,Builders pitching AI tools & asking for pain points
+Teaching,2026,6,196,18.973862536302033,"AI in learning, reading & teaching content"
+Design,2026,9,671,33.76950176144942,"Working with AI in the daily workflow (Claude Code, context)"
+Law,2026,13,23,2.987012987012987,Help requests & free image tools
+Accounting,2026,17,90,5.905511811023622,"Doom and gloom: jobs, CEOs & the industry's future"
+Software,2026,10,145,3.926347143243975,Writing & prompting: copy-paste with ChatGPT
+Medicine,2026,2,103,25.75,"Interpersonal conflict over AI use (boss, admin, students)"
+Law,2026,5,33,4.285714285714286,"Agents, testing & verifying AI output"
+Medicine,2023,17,6,6.382978723404255,"Doom and gloom: jobs, CEOs & the industry's future"
+Accounting,2023,17,27,6.958762886597938,"Doom and gloom: jobs, CEOs & the industry's future"
+Medicine,2023,0,11,11.702127659574469,"Research, surveys & professional ethics opinions"
+Teaching,2023,12,2,0.36764705882352944,"Websites, extensions & casual sharing (low coherence)"
+Design,2023,7,43,7.678571428571429,Builders pitching AI tools & asking for pain points
+Teaching,2023,6,150,27.573529411764707,"AI in learning, reading & teaching content"
+Accounting,2023,7,60,15.463917525773196,Builders pitching AI tools & asking for pain points
+Design,2026,10,110,5.5359838953195775,Writing & prompting: copy-paste with ChatGPT
+Law,2026,8,12,1.5584415584415585,"Slides, research tools & promo posts"
+Accounting,2026,15,66,4.330708661417323,Job search & AI in hiring
+Teaching,2026,12,3,0.2904162633107454,"Websites, extensions & casual sharing (low coherence)"
+Software,2026,3,8,0.2166260492824262,"Mixed: files, meeting summaries & bubble talk (low coherence)"
+Law,2026,16,16,2.0779220779220777,"Chatbots as search & advice (patients, clients)"
+Accounting,2026,13,30,1.968503937007874,Help requests & free image tools
+Law,2023,11,5,3.6496350364963503,Which skills to learn to stay relevant
+Accounting,2023,0,15,3.865979381443299,"Research, surveys & professional ethics opinions"
+Software,2023,0,9,1.2244897959183674,"Research, surveys & professional ethics opinions"
+Accounting,2023,10,17,4.381443298969073,Writing & prompting: copy-paste with ChatGPT
+Accounting,2023,13,18,4.639175257731959,Help requests & free image tools
+Medicine,2023,4,13,13.829787234042554,"Career choices, degrees & future of the field"
+Design,2026,15,78,3.925515853044791,Job search & AI in hiring
+Teaching,2026,17,47,4.549854791868345,"Doom and gloom: jobs, CEOs & the industry's future"
+Accounting,2026,2,135,8.858267716535433,"Interpersonal conflict over AI use (boss, admin, students)"
+Accounting,2026,10,70,4.593175853018373,Writing & prompting: copy-paste with ChatGPT
+Medicine,2026,16,11,2.75,"Chatbots as search & advice (patients, clients)"
+Design,2023,3,4,0.7142857142857143,"Mixed: files, meeting summaries & bubble talk (low coherence)"
+Design,2023,17,34,6.071428571428571,"Doom and gloom: jobs, CEOs & the industry's future"
+Law,2023,2,13,9.489051094890511,"Interpersonal conflict over AI use (boss, admin, students)"
+Software,2026,14,636,17.221770917952885,"Teams, management & org culture under AI adoption"
+Law,2026,4,45,5.8441558441558445,"Career choices, degrees & future of the field"
+Law,2026,12,5,0.6493506493506493,"Websites, extensions & casual sharing (low coherence)"
+Design,2026,5,10,0.5032712632108707,"Agents, testing & verifying AI output"
+Accounting,2026,6,23,1.5091863517060367,"AI in learning, reading & teaching content"
+Medicine,2026,1,3,0.75,"AI business, SaaS platforms & data costs"
+Design,2023,2,54,9.642857142857142,"Interpersonal conflict over AI use (boss, admin, students)"
+Law,2023,7,36,26.277372262773724,Builders pitching AI tools & asking for pain points
+Software,2026,4,399,10.804224207961008,"Career choices, degrees & future of the field"
+Software,2026,2,209,5.659355537503385,"Interpersonal conflict over AI use (boss, admin, students)"
+Software,2026,15,266,7.202816138640672,Job search & AI in hiring
+Software,2026,17,322,8.719198483617655,"Doom and gloom: jobs, CEOs & the industry's future"
+Teaching,2026,0,40,3.872216844143272,"Research, surveys & professional ethics opinions"
+Medicine,2026,4,54,13.5,"Career choices, degrees & future of the field"
+Design,2026,6,30,1.509813789632612,"AI in learning, reading & teaching content"
+Software,2023,8,2,0.272108843537415,"Slides, research tools & promo posts"
+Law,2026,14,39,5.064935064935065,"Teams, management & org culture under AI adoption"
+Software,2023,6,13,1.7687074829931972,"AI in learning, reading & teaching content"
+Software,2023,17,55,7.482993197278912,"Doom and gloom: jobs, CEOs & the industry's future"
+Design,2023,4,68,12.142857142857142,"Career choices, degrees & future of the field"
+Law,2026,2,155,20.12987012987013,"Interpersonal conflict over AI use (boss, admin, students)"
+Law,2026,11,17,2.207792207792208,Which skills to learn to stay relevant
+Law,2026,17,47,6.103896103896104,"Doom and gloom: jobs, CEOs & the industry's future"
+Software,2026,13,15,0.4061738424045491,Help requests & free image tools
+Teaching,2026,10,71,6.873184898354308,Writing & prompting: copy-paste with ChatGPT
+Teaching,2026,14,8,0.7744433688286544,"Teams, management & org culture under AI adoption"
+Medicine,2026,9,26,6.5,"Working with AI in the daily workflow (Claude Code, context)"
+Design,2023,1,13,2.3214285714285716,"AI business, SaaS platforms & data costs"
+Accounting,2023,2,36,9.278350515463918,"Interpersonal conflict over AI use (boss, admin, students)"
+Accounting,2023,11,30,7.731958762886598,Which skills to learn to stay relevant
+Medicine,2023,2,24,25.53191489361702,"Interpersonal conflict over AI use (boss, admin, students)"
+Accounting,2023,6,25,6.443298969072165,"AI in learning, reading & teaching content"
+Teaching,2026,2,410,39.69022265246854,"Interpersonal conflict over AI use (boss, admin, students)"
+Accounting,2026,11,64,4.199475065616798,Which skills to learn to stay relevant
+Software,2026,11,767,20.769022474952614,Which skills to learn to stay relevant
+Accounting,2026,4,355,23.293963254593177,"Career choices, degrees & future of the field"
+Teaching,2026,11,29,2.8073572120038723,Which skills to learn to stay relevant
+Accounting,2026,9,124,8.136482939632545,"Working with AI in the daily workflow (Claude Code, context)"
+Teaching,2023,10,21,3.860294117647059,Writing & prompting: copy-paste with ChatGPT
+Design,2023,16,5,0.8928571428571429,"Chatbots as search & advice (patients, clients)"
+Accounting,2023,4,81,20.876288659793815,"Career choices, degrees & future of the field"
+Software,2023,16,7,0.9523809523809523,"Chatbots as search & advice (patients, clients)"
+Design,2023,6,24,4.285714285714286,"AI in learning, reading & teaching content"
+Design,2023,9,45,8.035714285714286,"Working with AI in the daily workflow (Claude Code, context)"
+Design,2026,11,138,6.945143432310015,Which skills to learn to stay relevant
+Software,2026,9,648,17.546709991876522,"Working with AI in the daily workflow (Claude Code, context)"
+Design,2026,13,158,7.9516859587317565,Help requests & free image tools
+Medicine,2026,5,7,1.75,"Agents, testing & verifying AI output"
+Accounting,2023,9,5,1.288659793814433,"Working with AI in the daily workflow (Claude Code, context)"
+Software,2026,6,21,0.5686433793663688,"AI in learning, reading & teaching content"
+Law,2023,10,9,6.569343065693431,Writing & prompting: copy-paste with ChatGPT
+Accounting,2023,5,3,0.7731958762886598,"Agents, testing & verifying AI output"
+Medicine,2023,14,2,2.127659574468085,"Teams, management & org culture under AI adoption"
+Law,2023,15,5,3.6496350364963503,Job search & AI in hiring
+Accounting,2023,15,6,1.5463917525773196,Job search & AI in hiring
+Teaching,2023,14,3,0.5514705882352942,"Teams, management & org culture under AI adoption"
+Accounting,2023,16,6,1.5463917525773196,"Chatbots as search & advice (patients, clients)"
+Software,2026,8,2,0.05415651232060655,"Slides, research tools & promo posts"
+Design,2023,14,21,3.75,"Teams, management & org culture under AI adoption"
+Design,2023,5,1,0.17857142857142858,"Agents, testing & verifying AI output"
+Accounting,2026,12,3,0.1968503937007874,"Websites, extensions & casual sharing (low coherence)"
+Medicine,2023,12,1,1.0638297872340425,"Websites, extensions & casual sharing (low coherence)"
+Law,2026,15,7,0.9090909090909091,Job search & AI in hiring
+Teaching,2023,0,11,2.0220588235294117,"Research, surveys & professional ethics opinions"
+Teaching,2026,8,5,0.484027105517909,"Slides, research tools & promo posts"
+Law,2023,8,4,2.9197080291970803,"Slides, research tools & promo posts"
+Teaching,2023,1,1,0.18382352941176472,"AI business, SaaS platforms & data costs"
+Teaching,2026,15,7,0.6776379477250726,Job search & AI in hiring
+Design,2026,16,2,0.10065425264217413,"Chatbots as search & advice (patients, clients)"
+Accounting,2026,3,5,0.32808398950131235,"Mixed: files, meeting summaries & bubble talk (low coherence)"
+Law,2023,16,2,1.4598540145985401,"Chatbots as search & advice (patients, clients)"
+Law,2023,17,9,6.569343065693431,"Doom and gloom: jobs, CEOs & the industry's future"
+Design,2023,8,4,0.7142857142857143,"Slides, research tools & promo posts"
+Accounting,2026,8,2,0.13123359580052493,"Slides, research tools & promo posts"
+Design,2026,3,2,0.10065425264217413,"Mixed: files, meeting summaries & bubble talk (low coherence)"
+Teaching,2026,1,6,0.5808325266214908,"AI business, SaaS platforms & data costs"
+Software,2026,12,2,0.05415651232060655,"Websites, extensions & casual sharing (low coherence)"
+Medicine,2023,10,5,5.319148936170213,Writing & prompting: copy-paste with ChatGPT
+Law,2023,6,3,2.18978102189781,"AI in learning, reading & teaching content"
+Law,2023,9,1,0.7299270072992701,"Working with AI in the daily workflow (Claude Code, context)"
+Medicine,2023,13,3,3.1914893617021276,Help requests & free image tools
+Teaching,2023,15,2,0.36764705882352944,Job search & AI in hiring
+Medicine,2026,13,8,2.0,Help requests & free image tools
+Law,2026,3,2,0.2597402597402597,"Mixed: files, meeting summaries & bubble talk (low coherence)"
+Medicine,2023,11,2,2.127659574468085,Which skills to learn to stay relevant
+Software,2023,3,1,0.1360544217687075,"Mixed: files, meeting summaries & bubble talk (low coherence)"
+Design,2023,12,1,0.17857142857142858,"Websites, extensions & casual sharing (low coherence)"
+Law,2023,5,4,2.9197080291970803,"Agents, testing & verifying AI output"
+Law,2023,12,1,0.7299270072992701,"Websites, extensions & casual sharing (low coherence)"
+Teaching,2026,16,3,0.2904162633107454,"Chatbots as search & advice (patients, clients)"
+Medicine,2023,15,1,1.0638297872340425,Job search & AI in hiring
+Teaching,2026,5,1,0.0968054211035818,"Agents, testing & verifying AI output"
+Teaching,2023,5,1,0.18382352941176472,"Agents, testing & verifying AI output"
+Software,2023,12,1,0.1360544217687075,"Websites, extensions & casual sharing (low coherence)"
+Accounting,2023,8,1,0.25773195876288657,"Slides, research tools & promo posts"
+Teaching,2023,8,1,0.18382352941176472,"Slides, research tools & promo posts"
