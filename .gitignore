@@ -30,3 +30,6 @@ metastore_db/
 derby.log
 
 # Exported small CSV/JSON tables and figures are deliberately tracked.
+
+# Explicitly included analysis corpus
+!01 data/relevant_posts_final_10communities.jsonl

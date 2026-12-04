@@ -49,7 +49,7 @@ The original theme README is retained as historical context. Some narrative topi
 
 ## Data and provenance
 
-Raw Reddit JSONL, full relevant-post text files, trained model weights, caches, intermediate Parquet/NumPy data, and SQLite checkpoints are **not included**. Obtain the team's authorized data/checkpoint copies and follow the reproduction guide. The `01 raw data` and `03 presentation + papers` shared-drive folders were not in this submission ZIP.
+The [01 data](01%20data/) folder contains the existing 26,343-post relevant corpus and two aggregate count tables, added separately from the submission ZIP. Complete raw Reddit JSONL and its archives, trained model weights, caches, intermediate Parquet/NumPy data, and SQLite checkpoints are not included. The `03 presentation + papers` shared-drive folder is not included. See the data README for placement and reproduction limits.
 
 Historical and experimental notebook outputs were cleared to keep the repository small. Executed nb00, theme notebooks, and the current 2,650-label training notebook retain their outputs. Original execution counts/errors are recorded in [notebook_execution_status.json](docs/notebook_execution_status.json); file mappings and source hashes are in [import_manifest.json](docs/import_manifest.json). The original ZIP is unchanged.
 
