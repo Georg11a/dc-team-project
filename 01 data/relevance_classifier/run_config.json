@@ -1,0 +1,41 @@
+{
+  "input": "/sfs/weka/scratch/wsn4bd/distributed_computing_labs/scripts_v1/data/posts_2650_with_metadata.jsonl",
+  "review_file": "/sfs/weka/scratch/wsn4bd/distributed_computing_labs/scripts_v1/data/final_labels_2650.jsonl",
+  "reuse_run": null,
+  "output": "/sfs/weka/scratch/wsn4bd/distributed_computing_labs/scripts_v1/runs/final_labels_2650_cdfad2dd230b4fbd94cfc19c53bea94e",
+  "models": [
+    "tfidf_lr",
+    "tfidf_rf",
+    "embedding_gbt",
+    "bert",
+    "roberta",
+    "deberta"
+  ],
+  "allow_llm_eval": true,
+  "balance": false,
+  "seed": 42,
+  "folds": 3,
+  "vocab_size": 10000,
+  "max_labeled": 10000,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_revision": null,
+  "device": "cuda",
+  "transformer_checkpoints": {
+    "bert": "google-bert/bert-base-uncased",
+    "roberta": "FacebookAI/roberta-base",
+    "deberta": "microsoft/deberta-v3-base"
+  },
+  "transformer_revisions": {},
+  "transformer_device": "auto",
+  "transformer_batch_size": 8,
+  "transformer_max_length": 256,
+  "transformer_epochs": 3,
+  "transformer_learning_rates": [
+    2e-05,
+    3e-05
+  ],
+  "gradient_accumulation_steps": 2,
+  "gradient_checkpointing": false,
+  "transformer_weight_decay": 0.01,
+  "transformer_warmup_ratio": 0.1
+}

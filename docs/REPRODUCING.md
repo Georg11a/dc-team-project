@@ -2,7 +2,7 @@
 
 The repository organizes a submission snapshot. Most source notebooks retain the team's original Rivanna paths; cloning the repository is not sufficient to run them without data and the appropriate environment.
 
-Raw and selected post-level JSONL are not distributed in the current repository tree. Obtain the authorized research inputs separately. Final-paper classifier aggregates are in `01 data/relevance_classifier/`; see [the download checklist](CLASSIFIER_RESULTS_DOWNLOAD.md) for original validation/CV artifacts still needed.
+Raw and selected post-level JSONL are not distributed in the current repository tree. Obtain the authorized research inputs separately. Final-paper classifier aggregates are in `01 data/relevance_classifier/`; original validation/CV artifacts and configuration are now included. See [the artifact inventory and export guide](CLASSIFIER_RESULTS_DOWNLOAD.md) for their locations and instructions for future exports.
 
 ## Original server layout
 

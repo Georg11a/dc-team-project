@@ -1,0 +1,40 @@
+{
+  "parameter_dtype": "torch.float32",
+  "optimizer_eps": 1e-06,
+  "backend": "huggingface",
+  "model_name": "deberta",
+  "checkpoint": "microsoft/deberta-v3-base",
+  "requested_revision": null,
+  "resolved_revision": null,
+  "seed": 42,
+  "batch_size": 8,
+  "gradient_accumulation_steps": 2,
+  "max_length": 256,
+  "use_fast_tokenizer": false,
+  "device": "cuda",
+  "hyperparameters": {
+    "learning_rate": 2e-05,
+    "epochs": 3
+  },
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "gradient_checkpointing": false,
+  "optimizer_steps": 288,
+  "training_records": 1531,
+  "truncated_training_records": 459,
+  "long_text_policy": "right truncation at max_length tokens including special tokens",
+  "training_history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.6114353545735195
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.3924614536721359
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.293847055644634
+    }
+  ]
+}

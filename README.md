@@ -27,7 +27,7 @@ Classifier scores measure agreement with reviewed LLM annotations, not independe
 | Exported figures | [04 visualizations](04%20visualizations/) |
 | Environment and reproduction steps | [Reproduction guide](docs/REPRODUCING.md) |
 | Executed versus pending work | [Run status](docs/RUN_STATUS.md) |
-| Original result files still needed from Rivanna | [Download checklist](docs/CLASSIFIER_RESULTS_DOWNLOAD.md) |
+| Original artifact inventory and export instructions | [Result archive guide](docs/CLASSIFIER_RESULTS_DOWNLOAD.md) |
 
 ## Data and annotation
 
@@ -58,7 +58,7 @@ The following reproduces paper Table 3, rounded to three decimals. Precision, re
 
 Although DeBERTa-v3 has the highest test F1, **RoBERTa remains the validation-selected champion**. Its test confusion matrix is `[[313, 32], [33, 135]]` (rows = true labels, columns = predictions; labels = `[0, 1]`). Switching the champion after inspecting test scores would change the selection protocol.
 
-Machine-readable results are in [evaluation.json](01%20data/relevance_classifier/evaluation.json), [champion.json](01%20data/relevance_classifier/champion.json), [champion_subgroups.json](01%20data/relevance_classifier/champion_subgroups.json), and [test_metrics.csv](01%20data/relevance_classifier/test_metrics.csv). `evaluation.json` was recovered from saved notebook output; `champion.json` was reconstructed from that notebook's code and recorded run. They are not original server downloads. See [provenance](01%20data/relevance_classifier/provenance.json) and the [download checklist](docs/CLASSIFIER_RESULTS_DOWNLOAD.md) for the remaining original artifacts.
+Machine-readable results are in [evaluation.json](01%20data/relevance_classifier/evaluation.json), [champion.json](01%20data/relevance_classifier/champion.json), [champion_subgroups.json](01%20data/relevance_classifier/champion_subgroups.json), and [test_metrics.csv](01%20data/relevance_classifier/test_metrics.csv). The JSON artifacts are original files from the Rivanna export, replacing the earlier recovered/reconstructed copies without changing their metric values. Original [validation results](01%20data/relevance_classifier/validation.json), [CV results](01%20data/relevance_classifier/cv_results.json), run configuration, and transformer training metadata are also included. RoBERTa has the highest validation F1 (0.817891), confirming the recorded selection. See the [original figures](04%20visualizations/relevance_classifier/), [file hashes and verification](01%20data/relevance_classifier/provenance.json), and [artifact inventory](docs/CLASSIFIER_RESULTS_DOWNLOAD.md).
 
 ## Full-corpus screening and descriptive trends
 

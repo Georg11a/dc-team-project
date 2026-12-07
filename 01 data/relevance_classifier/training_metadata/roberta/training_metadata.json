@@ -1,0 +1,40 @@
+{
+  "parameter_dtype": "torch.float32",
+  "optimizer_eps": 1e-08,
+  "backend": "huggingface",
+  "model_name": "roberta",
+  "checkpoint": "FacebookAI/roberta-base",
+  "requested_revision": null,
+  "resolved_revision": null,
+  "seed": 42,
+  "batch_size": 8,
+  "gradient_accumulation_steps": 2,
+  "max_length": 256,
+  "use_fast_tokenizer": true,
+  "device": "cuda",
+  "hyperparameters": {
+    "learning_rate": 2e-05,
+    "epochs": 3
+  },
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "gradient_checkpointing": false,
+  "optimizer_steps": 288,
+  "training_records": 1531,
+  "truncated_training_records": 499,
+  "long_text_policy": "right truncation at max_length tokens including special tokens",
+  "training_history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.5407636802543775
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.3315904777372958
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.25104555706624343
+    }
+  ]
+}

@@ -1,34 +1,191 @@
 {
   "training_run": "/sfs/weka/scratch/wsn4bd/distributed_computing_labs/scripts_v1/runs/final_labels_2650_cdfad2dd230b4fbd94cfc19c53bea94e",
+  "source_archive": {
+    "filename": "classifier_results_final2650.tar.gz",
+    "sha256": "2ea18cb4cf9dfaa6d8e54479d176ea34fc5b996380641d6587f6e83d21eb63a7",
+    "bytes": 724776
+  },
   "source_notebook": "02 scripts/additional_scripts/02_Model_Training_and_Evaluation_2650_English.ipynb",
   "source_notebook_sha256": "93eea0433bdb9cbfc2e6e10aba7d577d4a604956d8b507622b76da43732af32f",
   "files": {
-    "evaluation.json": {
-      "status": "extracted from saved notebook output; not downloaded from server",
-      "cell_index_zero_based": 47,
-      "output_index_zero_based": 59
+    "04 visualizations/relevance_classifier/bert_confusion.png": {
+      "archive_member": "bert_confusion.png",
+      "bytes": 8087,
+      "sha256": "c221793d4edada1a78a1b2d99353b2beb3d7bfba506843bffc0f67a50b4219d7",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
     },
-    "champion.json": {
-      "status": "reconstructed from notebook evidence; not the original server file",
-      "evidence": "Saved report supplies model and threshold; training code supplies selection/backend and model_path construction; saved output supplies run directory."
+    "01 data/relevance_classifier/champion.json": {
+      "archive_member": "champion.json",
+      "bytes": 272,
+      "sha256": "53a274320386511faec679ed6f56f6da52ccae1d02c6bebaa1ee425a06d0419e",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
     },
-    "champion_subgroups.json": {
-      "status": "copied unchanged from downloaded aggregate file",
-      "source_filename": "champion_subgroups.json",
-      "source_sha256": "624d2fadba84ff938dad30198e04fd06416a69400d424f8763a1207098c41d40",
-      "checks": "Each subgroup partition totals 513 posts, 168 positives and confusion matrix [[313,32],[33,135]], matching evaluation.json. Original run provenance should be confirmed from Rivanna."
+    "01 data/relevance_classifier/champion_subgroups.json": {
+      "archive_member": "champion_subgroups.json",
+      "bytes": 6780,
+      "sha256": "624d2fadba84ff938dad30198e04fd06416a69400d424f8763a1207098c41d40",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
     },
-    "test_metrics.csv": {
-      "status": "derived from evaluation.json without rounding"
+    "01 data/relevance_classifier/cv_results.json": {
+      "archive_member": "cv_results.json",
+      "bytes": 18746,
+      "sha256": "cfc3694033ff38723a5f8a50a6238ad44321be6a311e82799a05d61fd6ee495d",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/deberta_confusion.png": {
+      "archive_member": "deberta_confusion.png",
+      "bytes": 8998,
+      "sha256": "5843027418d53e06c77bd0e1e99a4e02969bb66b6a800d42f4af7345f4132838",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/eda_label.png": {
+      "archive_member": "eda_label.png",
+      "bytes": 15387,
+      "sha256": "0bc117e47378375a1077589bb091743fb60f6d9598b7a74cbe447efa552fed1a",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/eda_subreddit.png": {
+      "archive_member": "eda_subreddit.png",
+      "bytes": 36686,
+      "sha256": "cc14aca113e97b59442ac340036007df0904f7a3229816ab2042001fffdef61e",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "01 data/relevance_classifier/embedding_config.json": {
+      "archive_member": "embedding_config.json",
+      "bytes": 176,
+      "sha256": "00a5b9a2d4337e6a60d2631ac0c452cda1f4820c0f3a1401ec29a5e6deeead00",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/embedding_gbt_confusion.png": {
+      "archive_member": "embedding_gbt_confusion.png",
+      "bytes": 9717,
+      "sha256": "ec28d385fe957a2e5cc02705f1b80d75ed1d6264fd47c23c043c487ea4c3b3c6",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "01 data/relevance_classifier/evaluation.json": {
+      "archive_member": "evaluation.json",
+      "bytes": 2819,
+      "sha256": "4d481efb56d658515fa46927616b163ab29cafc513a5684c7819d5b4f5589d41",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/hyperparameter_sensitivity.png": {
+      "archive_member": "hyperparameter_sensitivity.png",
+      "bytes": 31181,
+      "sha256": "23fe947ee531ce541baa1582886922a1eaa0f27023fe271043de8f05b1bedd22",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "01 data/relevance_classifier/training_metadata/bert/training_metadata.json": {
+      "archive_member": "models/bert/training_metadata.json",
+      "bytes": 946,
+      "sha256": "346fb136cc60460bdcf5c7f95cd5c8ae739d9bf58965eb3a769169d4550cac48",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "01 data/relevance_classifier/training_metadata/deberta/training_metadata.json": {
+      "archive_member": "models/deberta/training_metadata.json",
+      "bytes": 945,
+      "sha256": "81160ac777b2d165dd103c8e04fb7973adcdd8829d38d59fb78276a5cf246c8a",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "01 data/relevance_classifier/training_metadata/roberta/training_metadata.json": {
+      "archive_member": "models/roberta/training_metadata.json",
+      "bytes": 944,
+      "sha256": "c59a88d7c4c45cbc95d96d0100baad0f5d63593948ada1df5274fb3554c3a23d",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/roberta_confusion.png": {
+      "archive_member": "roberta_confusion.png",
+      "bytes": 8775,
+      "sha256": "0f076022f84b54fbf6a0e4275559dd2231827316aca81660e4a2aa3896b32034",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "01 data/relevance_classifier/run_config.json": {
+      "archive_member": "run_config.json",
+      "bytes": 1251,
+      "sha256": "8fc8eeded5d2d7ce6873dfb950b85df65976fb1658299fb76a7457359a6e4b43",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/tfidf_lr_confusion.png": {
+      "archive_member": "tfidf_lr_confusion.png",
+      "bytes": 7910,
+      "sha256": "ad733926b9bacf8371b70e0977f39135421a041ac5b81c8ea74a77211df30692",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/tfidf_rf_confusion.png": {
+      "archive_member": "tfidf_rf_confusion.png",
+      "bytes": 8317,
+      "sha256": "aa862d8456f1dc48e7a97ba353edca722da5886680c623a7afac1945991ed724",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "01 data/relevance_classifier/validation.json": {
+      "archive_member": "validation.json",
+      "bytes": 51902,
+      "sha256": "8d8efbab941ab873631b58d444455a1f9eee7dfd7bd3a7b920d5957bcde32e3d",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/visualizations/model_f1_comparison.pdf": {
+      "archive_member": "visualizations/model_f1_comparison.pdf",
+      "bytes": 24742,
+      "sha256": "0824f78d235515467675fc991ddc2a2eadf3c7bfa995d5378f397ff854c3cec4",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/visualizations/model_f1_comparison.png": {
+      "archive_member": "visualizations/model_f1_comparison.png",
+      "bytes": 127214,
+      "sha256": "73bd8903982d28e8fa82be1c479070640a206a256f128cb10dbac18a3d2ab91f",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/visualizations/model_metrics_heatmap.pdf": {
+      "archive_member": "visualizations/model_metrics_heatmap.pdf",
+      "bytes": 30597,
+      "sha256": "72ec4979376a5a215408d5fe745dfd2c6aef8c20e722b889f03eb5c0a3d097a5",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
+    },
+    "04 visualizations/relevance_classifier/visualizations/model_metrics_heatmap.png": {
+      "archive_member": "visualizations/model_metrics_heatmap.png",
+      "bytes": 210949,
+      "sha256": "47d5f2a7a6db00892d75d95311b6afdb51dcc85a71e73fe6359b0916898fb938",
+      "status": "original file copied byte-for-byte from user-supplied Rivanna export"
     }
   },
-  "original_files_still_to_download": [
-    "evaluation.json",
-    "champion.json",
-    "validation.json",
-    "cv_results.json",
-    "run_config.json",
-    "champion_subgroups.json",
-    "models/{bert,roberta,deberta}/training_metadata.json"
-  ]
+  "derived_files": {
+    "01 data/relevance_classifier/test_metrics.csv": {
+      "source": "01 data/relevance_classifier/evaluation.json",
+      "status": "numeric fields exported without rounding",
+      "sha256": "19c610537ddb093fd6eae5a4d4af3caedd36abf28c1b78d7c8a8df9347c5b064"
+    }
+  },
+  "excluded_archive_members": [
+    {
+      "archive_member": "visualizations/.ipynb_checkpoints/model_f1_comparison-checkpoint.png",
+      "reason": "Jupyter checkpoint; byte-identical to visualizations/model_f1_comparison.png"
+    },
+    {
+      "archive_member": "visualizations/.ipynb_checkpoints/model_metrics_heatmap-checkpoint.png",
+      "reason": "Jupyter checkpoint; byte-identical to visualizations/model_metrics_heatmap.png"
+    }
+  ],
+  "verification": {
+    "previous_json_content_matches_originals": {
+      "evaluation.json": true,
+      "champion.json": true,
+      "champion_subgroups.json": true
+    },
+    "test_posts": 513,
+    "test_positives": 168,
+    "validation_posts": 509,
+    "training_posts": 1531,
+    "champion": "roberta",
+    "threshold": 0.7,
+    "champion_validation_f1": 0.8178913738019169,
+    "checks": [
+      "All classification metrics agree with their confusion matrices.",
+      "All model thresholds match validation artifacts; selected validation F1 is maximal in each threshold grid.",
+      "Champion has the highest validation positive-class F1.",
+      "Selected hyperparameters maximize mean training CV F1; three folds sum to 1531 training posts and 462 positives.",
+      "Transformer metadata agrees with run configuration and selected hyperparameters.",
+      "Subgroup counts and confusion matrices sum to the champion test evaluation.",
+      "All imported originals retain archive byte content and SHA256 hashes."
+    ]
+  },
+  "original_files_still_to_download": []
 }

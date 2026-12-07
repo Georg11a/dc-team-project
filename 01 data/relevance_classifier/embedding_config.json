@@ -1,0 +1,7 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": null,
+  "max_seq_length": 256,
+  "normalize_embeddings": true,
+  "long_text_policy": "encoder truncation"
+}

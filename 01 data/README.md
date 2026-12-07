@@ -9,4 +9,4 @@ This directory publishes aggregate statistics and derived classifier results sup
 
 `relevant_posts_final_10communities.jsonl` (26,343 posts) is a local research input, excluded from Git along with other JSONL corpora. To rerun the theme notebooks, obtain the authorized research input separately and place/link it under `ai_work_theme_analysis/data/` on Rivanna. The full raw corpus is also required for nb00 and full-corpus inference.
 
-See [reproduction instructions](../docs/REPRODUCING.md), [classifier artifact provenance](relevance_classifier/provenance.json), and the [remaining download checklist](../docs/CLASSIFIER_RESULTS_DOWNLOAD.md).
+See [reproduction instructions](../docs/REPRODUCING.md), [classifier artifact provenance](relevance_classifier/provenance.json), and the [original artifact inventory and export guide](../docs/CLASSIFIER_RESULTS_DOWNLOAD.md).

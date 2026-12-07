@@ -1,6 +1,6 @@
 # Execution snapshot — December 4, 2026
 
-Repository documentation and aggregate classifier exports were updated on December 7 to match the final paper. This table still describes the original execution snapshot. The paper focuses on relevance classification (RQ1), corpus construction, Spark benchmarks, and descriptive shares; the theme/community-classifier work below is supplementary. See [classifier artifact provenance](../01%20data/relevance_classifier/provenance.json) for recovered results and [remaining original downloads](CLASSIFIER_RESULTS_DOWNLOAD.md).
+Repository documentation and aggregate classifier exports were updated on December 7 to match the final paper. This table still describes the original execution snapshot. The paper focuses on relevance classification (RQ1), corpus construction, Spark benchmarks, and descriptive shares; the theme/community-classifier work below is supplementary. See [classifier artifact provenance](../01%20data/relevance_classifier/provenance.json) for verified original results imported from the Rivanna archive and the [artifact inventory](CLASSIFIER_RESULTS_DOWNLOAD.md).
 
 Status is based on notebook output saved in the submitted ZIP. A saved successful execution is evidence about that notebook, not a guarantee that every exported file was produced in the same run.
 
