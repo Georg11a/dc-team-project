@@ -1,11 +1,12 @@
-# Analysis data
+# Aggregate data and classifier results
 
-These files are the existing analysis corpus and aggregate counts, not the pending DeBERTa rerun.
+This directory publishes aggregate statistics and derived classifier results supporting the final paper. Reddit post text is not distributed in the current repository tree.
 
-- `relevant_posts_final_10communities.jsonl`: 26,343 selected posts, used by the theme notebooks. Copy/link into `ai_work_theme_analysis/data/` on Rivanna. Contains post text and metadata; the existing selection combines model screening and reviewed records.
-- `monthly_counts.csv`: full-corpus monthly counts exported by nb00, used as denominators for prevalence analysis.
-- `volume_by_community_year.csv`: selected-corpus community/year volume table from theme analysis.
+- `monthly_counts.csv`: full-corpus monthly counts exported by nb00, used as prevalence denominators (810 community-month rows).
+- `volume_by_community_year.csv`: selected-corpus volume summary from theme analysis. The existing export has 10 rows; inspect its columns before treating it as a complete community-by-year panel.
+- `relevance_classifier/`: the final paper's 513-post test evaluation, champion information, subgroup metrics, and artifact provenance.
+- `manifest.json`: byte sizes, row counts, and SHA256 hashes for the two aggregate CSVs above.
 
-The complete raw JSONL corpus and its two archives are intentionally excluded. Consequently, this repository provides the downstream analysis input but does not contain all raw input required to rerun nb00 or full-corpus model inference.
+`relevant_posts_final_10communities.jsonl` (26,343 posts) is a local research input, excluded from Git along with other JSONL corpora. To rerun the theme notebooks, obtain the authorized research input separately and place/link it under `ai_work_theme_analysis/data/` on Rivanna. The full raw corpus is also required for nb00 and full-corpus inference.
 
-See `manifest.json` for byte sizes, row counts, and SHA256 hashes.
+See [reproduction instructions](../docs/REPRODUCING.md), [classifier artifact provenance](relevance_classifier/provenance.json), and the [remaining download checklist](../docs/CLASSIFIER_RESULTS_DOWNLOAD.md).

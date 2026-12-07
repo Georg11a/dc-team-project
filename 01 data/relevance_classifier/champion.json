@@ -1,0 +1,7 @@
+{
+  "model": "roberta",
+  "threshold": 0.7,
+  "selection": "validation positive-class F1",
+  "backend": "huggingface",
+  "model_path": "/sfs/weka/scratch/wsn4bd/distributed_computing_labs/scripts_v1/runs/final_labels_2650_cdfad2dd230b4fbd94cfc19c53bea94e/models/roberta"
+}

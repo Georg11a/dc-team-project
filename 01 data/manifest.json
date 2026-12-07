@@ -10,11 +10,5 @@
     "bytes": 491,
     "rows": 10,
     "sha256": "48f7d7b0a5fdce9cfefdd24a34f0408f30db0ba1597385a3e4f00a92728b96cd"
-  },
-  {
-    "file": "relevant_posts_final_10communities.jsonl",
-    "bytes": 99424084,
-    "rows": 26343,
-    "sha256": "4aee0797c8e3ff2c4bfd6cfe025daeefde61f61a5bf120ceb1adb96594c1ad70"
   }
 ]
